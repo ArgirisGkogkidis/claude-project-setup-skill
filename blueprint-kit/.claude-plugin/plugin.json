@@ -1,0 +1,6 @@
+{
+  "name": "blueprint-kit",
+  "description": "Docs-first, ADR-before-code project scaffolding skills for Claude Code: hybrid monorepos, Obsidian vaults, markdown task systems, k3s/ArgoCD infra, and AI-driven session protocols.",
+  "version": "0.1.0",
+  "skills": "./skills"
+}
